@@ -1,0 +1,89 @@
+INVOICE
+
+Invoice Number: INV-2026-00458
+Invoice Date: June 5, 2026
+Due Date: June 20, 2026
+Purchase Order: PO-98214
+
+---
+
+BILL TO:
+Green Systems LLC
+Attn: Phillip Lowe
+123 Business Ave
+Little Rock, AR 72201
+United States
+Email: phillip@greensystems.com
+
+---
+
+FROM:
+NovaTech Solutions Inc.
+456 Innovation Drive
+Austin, TX 78701
+United States
+Phone: +1 (512) 555-0199
+Email: billing@novatech.com
+Tax ID: 74-1234567
+
+---
+
+ITEMS:
+
+1. Description: Web Application Development
+   Quantity: 40 hours
+   Unit Price: $85.00
+   Amount: $3,400.00
+
+2. Description: API Integration (Stripe, Square)
+   Quantity: 15 hours
+   Unit Price: $95.00
+   Amount: $1,425.00
+
+3. Description: Cloud Hosting (May 2026)
+   Quantity: 1
+   Unit Price: $220.00
+   Amount: $220.00
+
+4. Description: Support & Maintenance Plan
+   Quantity: 1
+   Unit Price: $150.00
+   Amount: $150.00
+
+---
+
+SUBTOTAL: $5,195.00
+DISCOUNT (10%): -$519.50
+TAX (Sales Tax 8.625%): $403.22
+
+---
+
+TOTAL: $5,078.72
+AMOUNT DUE: $5,078.72
+
+---
+
+PAYMENT TERMS:
+Net 15 days
+
+PAYMENT METHOD:
+Bank Transfer
+Bank Name: Chase Bank
+Account Name: NovaTech Solutions Inc.
+Account Number: 123456789
+Routing Number: 021000021
+SWIFT: CHASUS33
+
+---
+
+NOTES:
+Thank you for your business. Please include the invoice number on your payment.
+Late payments may incur a 2% monthly fee.
+
+---
+
+REMIT TO:
+NovaTech Solutions Inc.
+Accounts Receivable Department
+456 Innovation Drive
+Austin, TX 78701

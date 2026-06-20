@@ -1,0 +1,2282 @@
+[
+  {
+    "invoice_id": "INV-1000",
+    "invoice_date": "2026-03-10",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "Delta Retail",
+    "financials": {
+      "subtotal": 1733.06,
+      "tax": 86.24,
+      "total": 1819.3,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1001",
+    "invoice_date": "2026-03-02",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 3150.07,
+      "tax": 201.22,
+      "total": 3351.29,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1002",
+    "invoice_date": "2026-02-11",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "BrightScale Inc",
+    "financials": {
+      "subtotal": 3597.12,
+      "tax": 282.78,
+      "total": 3879.9,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1003",
+    "invoice_date": "2026-04-22",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Mike Repairs",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 3579.59,
+      "tax": 197.72,
+      "total": 3777.31,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1004",
+    "invoice_date": "2026-01-03",
+    "direction": "OUTBOUND",
+    "entity_issuer": "NovaTech Solutions",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 2100.18,
+      "tax": 41.15,
+      "total": 2141.33,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1005",
+    "invoice_date": "2026-04-09",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Alpha Group",
+    "financials": {
+      "subtotal": 2959.08,
+      "tax": 182.99,
+      "total": 3142.07,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1006",
+    "invoice_date": "2026-01-04",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 3342.77,
+      "tax": 129.77,
+      "total": 3472.54,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1007",
+    "invoice_date": "2026-05-25",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Peak Consulting",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 3698.13,
+      "tax": 82.48,
+      "total": 3780.61,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1008",
+    "invoice_date": "2026-02-20",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Urban Streetwear",
+    "financials": {
+      "subtotal": 2069.37,
+      "tax": 86.37,
+      "total": 2155.74,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1009",
+    "invoice_date": "2026-05-15",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 2362.12,
+      "tax": 55.7,
+      "total": 2417.82,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1010",
+    "invoice_date": "2026-04-07",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "BrightScale Inc",
+    "financials": {
+      "subtotal": 4584.88,
+      "tax": 443.58,
+      "total": 5028.46,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1011",
+    "invoice_date": "2026-05-09",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Mike Repairs",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 2292.56,
+      "tax": 189.04,
+      "total": 2481.6,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1012",
+    "invoice_date": "2026-04-22",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Alpha Group",
+    "financials": {
+      "subtotal": 4819.28,
+      "tax": 141.05,
+      "total": 4960.33,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1013",
+    "invoice_date": "2026-03-13",
+    "direction": "OUTBOUND",
+    "entity_issuer": "CloudBase Inc",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 728.7,
+      "tax": 26.62,
+      "total": 755.32,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1014",
+    "invoice_date": "2026-01-13",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 2755.24,
+      "tax": 246.85,
+      "total": 3002.09,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1015",
+    "invoice_date": "2026-03-22",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Stripe",
+    "entity_receiver": "The Utopia Deli",
+    "financials": {
+      "subtotal": 4395.74,
+      "tax": 377.65,
+      "total": 4773.39,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1016",
+    "invoice_date": "2026-01-26",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "BrightScale Inc",
+    "financials": {
+      "subtotal": 279.22,
+      "tax": 14.85,
+      "total": 294.07,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1017",
+    "invoice_date": "2026-04-22",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Delta Retail",
+    "financials": {
+      "subtotal": 1899.84,
+      "tax": 189.03,
+      "total": 2088.87,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1018",
+    "invoice_date": "2026-01-23",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 1948.87,
+      "tax": 111.16,
+      "total": 2060.03,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1019",
+    "invoice_date": "2026-01-31",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 1860.7,
+      "tax": 143.68,
+      "total": 2004.38,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1020",
+    "invoice_date": "2026-03-13",
+    "direction": "OUTBOUND",
+    "entity_issuer": "NovaTech Solutions",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 3247.48,
+      "tax": 71.34,
+      "total": 3318.82,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1021",
+    "invoice_date": "2026-04-29",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 3719.5,
+      "tax": 152.36,
+      "total": 3871.86,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1022",
+    "invoice_date": "2026-01-15",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "Alpha Group",
+    "financials": {
+      "subtotal": 1976.98,
+      "tax": 2.87,
+      "total": 1979.85,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1023",
+    "invoice_date": "2026-05-24",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "Delta Retail",
+    "financials": {
+      "subtotal": 1023.86,
+      "tax": 93.54,
+      "total": 1117.4,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1024",
+    "invoice_date": "2026-01-03",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Mike Repairs",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 4305.34,
+      "tax": 152.29,
+      "total": 4457.63,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1025",
+    "invoice_date": "2026-05-11",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Stripe",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 4537.87,
+      "tax": 429.98,
+      "total": 4967.85,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1026",
+    "invoice_date": "2026-03-09",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Delta Retail",
+    "financials": {
+      "subtotal": 4412.01,
+      "tax": 277.3,
+      "total": 4689.31,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1027",
+    "invoice_date": "2026-05-16",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "BrightScale Inc",
+    "financials": {
+      "subtotal": 355.58,
+      "tax": 34.71,
+      "total": 390.29,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1028",
+    "invoice_date": "2026-01-29",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 4885.75,
+      "tax": 372.11,
+      "total": 5257.86,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1029",
+    "invoice_date": "2026-01-31",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Mike Repairs",
+    "entity_receiver": "The Utopia Deli",
+    "financials": {
+      "subtotal": 517.7,
+      "tax": 26.58,
+      "total": 544.28,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1030",
+    "invoice_date": "2026-03-18",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 4439.06,
+      "tax": 5.81,
+      "total": 4444.87,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1031",
+    "invoice_date": "2026-04-29",
+    "direction": "OUTBOUND",
+    "entity_issuer": "NovaTech Solutions",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 4287.99,
+      "tax": 418.8,
+      "total": 4706.79,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1032",
+    "invoice_date": "2026-04-22",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Shenzhen Apex",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 2726.97,
+      "tax": 83.53,
+      "total": 2810.5,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1033",
+    "invoice_date": "2026-05-10",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Urban Streetwear",
+    "financials": {
+      "subtotal": 1213.03,
+      "tax": 8.42,
+      "total": 1221.45,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1034",
+    "invoice_date": "2026-01-11",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Delta Retail",
+    "financials": {
+      "subtotal": 144.61,
+      "tax": 5.47,
+      "total": 150.08,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1035",
+    "invoice_date": "2026-01-01",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 2302.79,
+      "tax": 82.15,
+      "total": 2384.94,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1036",
+    "invoice_date": "2026-03-08",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 4204.56,
+      "tax": 6.48,
+      "total": 4211.04,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1037",
+    "invoice_date": "2026-02-22",
+    "direction": "OUTBOUND",
+    "entity_issuer": "CloudBase Inc",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 371.36,
+      "tax": 0.77,
+      "total": 372.13,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1038",
+    "invoice_date": "2026-05-07",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Delta Logistics",
+    "entity_receiver": "The Utopia Deli",
+    "financials": {
+      "subtotal": 2125.62,
+      "tax": 104.88,
+      "total": 2230.5,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1039",
+    "invoice_date": "2026-01-23",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 2769.34,
+      "tax": 175.46,
+      "total": 2944.8,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1040",
+    "invoice_date": "2026-01-26",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Peak Consulting",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 3903.57,
+      "tax": 87.19,
+      "total": 3990.76,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1041",
+    "invoice_date": "2026-01-29",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Stripe",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 1334.82,
+      "tax": 106.86,
+      "total": 1441.68,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1042",
+    "invoice_date": "2026-02-01",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "BrightScale Inc",
+    "financials": {
+      "subtotal": 2475.01,
+      "tax": 8.84,
+      "total": 2483.85,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1043",
+    "invoice_date": "2026-03-16",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "BrightScale Inc",
+    "financials": {
+      "subtotal": 3951.62,
+      "tax": 92.2,
+      "total": 4043.82,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1044",
+    "invoice_date": "2026-04-09",
+    "direction": "OUTBOUND",
+    "entity_issuer": "CloudBase Inc",
+    "entity_receiver": "The Utopia Deli",
+    "financials": {
+      "subtotal": 2627.29,
+      "tax": 180.87,
+      "total": 2808.16,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1045",
+    "invoice_date": "2026-01-30",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 4309.75,
+      "tax": 306.81,
+      "total": 4616.56,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1046",
+    "invoice_date": "2026-03-13",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 3487.56,
+      "tax": 19.64,
+      "total": 3507.2,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1047",
+    "invoice_date": "2026-02-15",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 2688.98,
+      "tax": 0.49,
+      "total": 2689.47,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1048",
+    "invoice_date": "2026-01-08",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "Delta Retail",
+    "financials": {
+      "subtotal": 2185.11,
+      "tax": 57.29,
+      "total": 2242.4,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1049",
+    "invoice_date": "2026-01-14",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 4922.25,
+      "tax": 65.84,
+      "total": 4988.09,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1050",
+    "invoice_date": "2026-02-01",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 3682.66,
+      "tax": 163.97,
+      "total": 3846.63,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1051",
+    "invoice_date": "2026-02-24",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Arkansas Supply Co",
+    "entity_receiver": "The Utopia Deli",
+    "financials": {
+      "subtotal": 4714.76,
+      "tax": 175.25,
+      "total": 4890.01,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1052",
+    "invoice_date": "2026-05-28",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Mike Repairs",
+    "entity_receiver": "The Utopia Deli",
+    "financials": {
+      "subtotal": 1039.22,
+      "tax": 75.31,
+      "total": 1114.53,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1053",
+    "invoice_date": "2026-04-14",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Arkansas Supply Co",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 1598.72,
+      "tax": 127.15,
+      "total": 1725.87,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1054",
+    "invoice_date": "2026-02-18",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Stripe",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 3819.41,
+      "tax": 195.93,
+      "total": 4015.34,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1055",
+    "invoice_date": "2026-01-01",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Shenzhen Apex",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 2907.81,
+      "tax": 256.72,
+      "total": 3164.53,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1056",
+    "invoice_date": "2026-01-28",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Peak Consulting",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 605.67,
+      "tax": 1.67,
+      "total": 607.34,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1057",
+    "invoice_date": "2026-01-20",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "Alpha Group",
+    "financials": {
+      "subtotal": 4264.21,
+      "tax": 138.08,
+      "total": 4402.29,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1058",
+    "invoice_date": "2026-01-06",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Arkansas Supply Co",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 3890.01,
+      "tax": 23.73,
+      "total": 3913.74,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1059",
+    "invoice_date": "2026-01-25",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "BrightScale Inc",
+    "financials": {
+      "subtotal": 2177.63,
+      "tax": 145.59,
+      "total": 2323.22,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1060",
+    "invoice_date": "2026-01-13",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Delta Retail",
+    "financials": {
+      "subtotal": 2204.86,
+      "tax": 97.92,
+      "total": 2302.78,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1061",
+    "invoice_date": "2026-02-16",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Delta Retail",
+    "financials": {
+      "subtotal": 3185.3,
+      "tax": 277.66,
+      "total": 3462.96,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1062",
+    "invoice_date": "2026-01-16",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 2929.29,
+      "tax": 150.22,
+      "total": 3079.51,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1063",
+    "invoice_date": "2026-01-26",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Peak Consulting",
+    "entity_receiver": "The Utopia Deli",
+    "financials": {
+      "subtotal": 2528.06,
+      "tax": 74.59,
+      "total": 2602.65,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1064",
+    "invoice_date": "2026-03-15",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Mike Repairs",
+    "entity_receiver": "The Utopia Deli",
+    "financials": {
+      "subtotal": 3727.28,
+      "tax": 94.0,
+      "total": 3821.28,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1065",
+    "invoice_date": "2026-03-17",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Shenzhen Apex",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 2812.78,
+      "tax": 181.55,
+      "total": 2994.33,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1066",
+    "invoice_date": "2026-01-23",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Shenzhen Apex",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 1236.25,
+      "tax": 54.91,
+      "total": 1291.16,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1067",
+    "invoice_date": "2026-01-02",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Arkansas Supply Co",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 4431.07,
+      "tax": 408.09,
+      "total": 4839.16,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1068",
+    "invoice_date": "2026-05-14",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 461.94,
+      "tax": 33.25,
+      "total": 495.19,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1069",
+    "invoice_date": "2026-04-06",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 3403.06,
+      "tax": 129.03,
+      "total": 3532.09,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1070",
+    "invoice_date": "2026-02-23",
+    "direction": "OUTBOUND",
+    "entity_issuer": "CloudBase Inc",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 4950.19,
+      "tax": 269.41,
+      "total": 5219.6,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1071",
+    "invoice_date": "2026-05-01",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 470.69,
+      "tax": 45.73,
+      "total": 516.42,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1072",
+    "invoice_date": "2026-02-22",
+    "direction": "OUTBOUND",
+    "entity_issuer": "CloudBase Inc",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 2507.56,
+      "tax": 65.5,
+      "total": 2573.06,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1073",
+    "invoice_date": "2026-01-19",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Urban Streetwear",
+    "financials": {
+      "subtotal": 1691.83,
+      "tax": 147.44,
+      "total": 1839.27,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1074",
+    "invoice_date": "2026-05-29",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Delta Logistics",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 4610.45,
+      "tax": 289.71,
+      "total": 4900.16,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1075",
+    "invoice_date": "2026-05-03",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 3185.67,
+      "tax": 289.83,
+      "total": 3475.5,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1076",
+    "invoice_date": "2026-01-09",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Mike Repairs",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 4822.58,
+      "tax": 138.59,
+      "total": 4961.17,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1077",
+    "invoice_date": "2026-05-10",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Delta Logistics",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 212.09,
+      "tax": 12.31,
+      "total": 224.4,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1078",
+    "invoice_date": "2026-02-28",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Delta Logistics",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 1975.71,
+      "tax": 7.1,
+      "total": 1982.81,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1079",
+    "invoice_date": "2026-03-15",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 1435.42,
+      "tax": 102.04,
+      "total": 1537.46,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1080",
+    "invoice_date": "2026-04-10",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Arkansas Supply Co",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 3209.6,
+      "tax": 292.43,
+      "total": 3502.03,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1081",
+    "invoice_date": "2026-01-24",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 2533.92,
+      "tax": 65.24,
+      "total": 2599.16,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1082",
+    "invoice_date": "2026-03-10",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 1718.83,
+      "tax": 69.13,
+      "total": 1787.96,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1083",
+    "invoice_date": "2026-01-02",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Alpha Group",
+    "financials": {
+      "subtotal": 2136.75,
+      "tax": 144.53,
+      "total": 2281.28,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1084",
+    "invoice_date": "2026-05-01",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 1944.63,
+      "tax": 180.28,
+      "total": 2124.91,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1085",
+    "invoice_date": "2026-01-24",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Arkansas Supply Co",
+    "entity_receiver": "The Utopia Deli",
+    "financials": {
+      "subtotal": 3013.34,
+      "tax": 76.27,
+      "total": 3089.61,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1086",
+    "invoice_date": "2026-03-08",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 1924.82,
+      "tax": 95.88,
+      "total": 2020.7,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1087",
+    "invoice_date": "2026-01-26",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Arkansas Supply Co",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 1117.43,
+      "tax": 11.72,
+      "total": 1129.15,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1088",
+    "invoice_date": "2026-05-26",
+    "direction": "OUTBOUND",
+    "entity_issuer": "CloudBase Inc",
+    "entity_receiver": "The Utopia Deli",
+    "financials": {
+      "subtotal": 1096.78,
+      "tax": 77.84,
+      "total": 1174.62,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1089",
+    "invoice_date": "2026-01-10",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Urban Streetwear",
+    "financials": {
+      "subtotal": 539.94,
+      "tax": 41.21,
+      "total": 581.15,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1090",
+    "invoice_date": "2026-03-06",
+    "direction": "OUTBOUND",
+    "entity_issuer": "CloudBase Inc",
+    "entity_receiver": "The Utopia Deli",
+    "financials": {
+      "subtotal": 4301.48,
+      "tax": 386.89,
+      "total": 4688.37,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1091",
+    "invoice_date": "2026-04-27",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Mike Repairs",
+    "entity_receiver": "The Utopia Deli",
+    "financials": {
+      "subtotal": 1809.14,
+      "tax": 180.16,
+      "total": 1989.3,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1092",
+    "invoice_date": "2026-02-01",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 1699.26,
+      "tax": 96.26,
+      "total": 1795.52,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1093",
+    "invoice_date": "2026-05-04",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 4679.81,
+      "tax": 76.87,
+      "total": 4756.68,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1094",
+    "invoice_date": "2026-01-24",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 3472.9,
+      "tax": 119.47,
+      "total": 3592.37,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1095",
+    "invoice_date": "2026-05-07",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 2987.58,
+      "tax": 136.3,
+      "total": 3123.88,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1096",
+    "invoice_date": "2026-02-25",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Alpha Group",
+    "financials": {
+      "subtotal": 4740.34,
+      "tax": 15.34,
+      "total": 4755.68,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1097",
+    "invoice_date": "2026-03-15",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Alpha Group",
+    "financials": {
+      "subtotal": 4965.76,
+      "tax": 494.16,
+      "total": 5459.92,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1098",
+    "invoice_date": "2026-01-28",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Shenzhen Apex",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 3937.09,
+      "tax": 327.13,
+      "total": 4264.22,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1099",
+    "invoice_date": "2026-01-31",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Urban Streetwear",
+    "financials": {
+      "subtotal": 3888.41,
+      "tax": 355.12,
+      "total": 4243.53,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1100",
+    "invoice_date": "2026-05-27",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "Alpha Group",
+    "financials": {
+      "subtotal": 3292.45,
+      "tax": 34.03,
+      "total": 3326.48,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1101",
+    "invoice_date": "2026-02-13",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 4578.7,
+      "tax": 89.51,
+      "total": 4668.21,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1102",
+    "invoice_date": "2026-01-24",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Peak Consulting",
+    "entity_receiver": "The Utopia Deli",
+    "financials": {
+      "subtotal": 2558.2,
+      "tax": 195.58,
+      "total": 2753.78,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1103",
+    "invoice_date": "2026-05-13",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Mike Repairs",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 132.36,
+      "tax": 10.81,
+      "total": 143.17,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1104",
+    "invoice_date": "2026-05-28",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 1461.41,
+      "tax": 66.83,
+      "total": 1528.24,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1105",
+    "invoice_date": "2026-03-15",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Mike Repairs",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 2530.48,
+      "tax": 79.93,
+      "total": 2610.41,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1106",
+    "invoice_date": "2026-02-28",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Mike Repairs",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 704.49,
+      "tax": 30.79,
+      "total": 735.28,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1107",
+    "invoice_date": "2026-01-16",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Stripe",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 787.58,
+      "tax": 26.67,
+      "total": 814.25,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1108",
+    "invoice_date": "2026-04-05",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 57.38,
+      "tax": 3.88,
+      "total": 61.26,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1109",
+    "invoice_date": "2026-04-03",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Alpha Group",
+    "financials": {
+      "subtotal": 1910.38,
+      "tax": 28.91,
+      "total": 1939.29,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1110",
+    "invoice_date": "2026-03-10",
+    "direction": "OUTBOUND",
+    "entity_issuer": "NovaTech Solutions",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 2482.38,
+      "tax": 114.1,
+      "total": 2596.48,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1111",
+    "invoice_date": "2026-05-14",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Alpha Group",
+    "financials": {
+      "subtotal": 1894.18,
+      "tax": 90.62,
+      "total": 1984.8,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1112",
+    "invoice_date": "2026-04-05",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Peak Consulting",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 2245.59,
+      "tax": 11.56,
+      "total": 2257.15,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1113",
+    "invoice_date": "2026-05-24",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Peak Consulting",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 4152.35,
+      "tax": 71.72,
+      "total": 4224.07,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1114",
+    "invoice_date": "2026-02-24",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Peak Consulting",
+    "entity_receiver": "MOD 1 Apparel",
+    "financials": {
+      "subtotal": 3516.02,
+      "tax": 45.56,
+      "total": 3561.58,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1115",
+    "invoice_date": "2026-03-07",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Mike Repairs",
+    "entity_receiver": "The Utopia Deli",
+    "financials": {
+      "subtotal": 3688.69,
+      "tax": 85.47,
+      "total": 3774.16,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1116",
+    "invoice_date": "2026-01-02",
+    "direction": "INBOUND",
+    "entity_issuer": "The Utopia Deli",
+    "entity_receiver": "Urban Streetwear",
+    "financials": {
+      "subtotal": 3469.61,
+      "tax": 125.25,
+      "total": 3594.86,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1117",
+    "invoice_date": "2026-03-25",
+    "direction": "OUTBOUND",
+    "entity_issuer": "Delta Logistics",
+    "entity_receiver": "Green Systems LLC",
+    "financials": {
+      "subtotal": 2091.22,
+      "tax": 110.48,
+      "total": 2201.7,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AP"
+    }
+  },
+  {
+    "invoice_id": "INV-1118",
+    "invoice_date": "2026-02-28",
+    "direction": "INBOUND",
+    "entity_issuer": "Green Systems LLC",
+    "entity_receiver": "Vision Corp",
+    "financials": {
+      "subtotal": 2423.33,
+      "tax": 61.51,
+      "total": 2484.84,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "PAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  },
+  {
+    "invoice_id": "INV-1119",
+    "invoice_date": "2026-02-15",
+    "direction": "INBOUND",
+    "entity_issuer": "MOD 1 Apparel",
+    "entity_receiver": "NextGen Stores",
+    "financials": {
+      "subtotal": 4335.99,
+      "tax": 78.19,
+      "total": 4414.18,
+      "currency": "USD"
+    },
+    "payment": {
+      "status": "UNPAID"
+    },
+    "classification": {
+      "type": "AR"
+    }
+  }
+]
